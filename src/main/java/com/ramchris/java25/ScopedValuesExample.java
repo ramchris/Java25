@@ -14,4 +14,8 @@ public class ScopedValuesExample {
         System.out.println("[JEP 506] " + result);
         System.out.println("[JEP 506] Outside scope: " + greet());
     }
+
+    static void main() {
+        ScopedValuesExample.demo();
+    }
 }
